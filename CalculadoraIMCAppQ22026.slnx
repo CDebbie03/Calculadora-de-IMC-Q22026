@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026.Droid/CalculadoraIMCAppQ22026.Droid.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026.iOS/CalculadoraIMCAppQ22026.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026.Mac/CalculadoraIMCAppQ22026.Mac.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026.WinUI/CalculadoraIMCAppQ22026.WinUI.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026/CalculadoraIMCAppQ22026.csproj" />
+</Solution>
